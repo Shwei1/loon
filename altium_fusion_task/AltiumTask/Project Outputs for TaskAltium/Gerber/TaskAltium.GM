@@ -1,5 +1,5 @@
 G04*
-G04 #@! TF.GenerationSoftware,Altium Limited,Altium Designer,26.11.1 (5)*
+G04 #@! TF.GenerationSoftware,Altium Limited,Altium Designer,26.12.2 (9)*
 G04*
 G04 Layer_Color=0*
 G04 Board_Origin=21653543|20866142*
@@ -7,15 +7,15 @@ G04 Board_Origin=21653543|20866142*
 %MOMM*%
 G71*
 G04*
-G04 #@! TF.SameCoordinates,D6FD85C2-D5C2-495C-9512-F0C5510431DB*
+G04 #@! TF.SameCoordinates,E1758F04-A8E9-4C11-ACA8-EF56C7FACD67*
 G04*
 G04*
 G04 #@! TF.FilePolarity,Positive*
 G04*
 G01*
 G75*
-%ADD27C,0.0254*%
-D27*
+%ADD25C,0.0254*%
+D25*
 X0Y30000D02*
 X-0Y535000D01*
 X-104D01*

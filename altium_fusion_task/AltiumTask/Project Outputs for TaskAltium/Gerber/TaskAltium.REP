@@ -2,29 +2,15 @@
 FileName = TaskAltium.GBR
 AutoAperture = True
 *************************************************************
-Generating : Bottom Layer
-      File : TaskAltium.GBL
+Generating : Top Overlay
+      File : TaskAltium.GTO
 
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
+    Adding Layer      : Top Overlay
 
 
 Used DCodes :
-    D12
-    D13
-    D14
-    D15
-    D16
-    D17
-    D18
-    D19
-    D20
-    D21
-    D22
-    D23
-    D25
-    D26
+    D10
+    D11
 *************************************************************
 
 *************************************************************
@@ -48,8 +34,64 @@ Used DCodes :
     D18
     D19
     D20
+*************************************************************
+
+*************************************************************
+Generating : Bottom Overlay
+      File : TaskAltium.GBO
+
+    Adding Layer      : Bottom Overlay
+
+
+Used DCodes :
+    D11
+*************************************************************
+
+*************************************************************
+Generating : Bottom Layer
+      File : TaskAltium.GBL
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
+    D18
+    D19
+    D20
     D21
-    D22
+    D23
+    D24
+*************************************************************
+
+*************************************************************
+Generating : Bottom Solder
+      File : TaskAltium.GBS
+
+    Adding Layer      : Bottom Solder
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
+    D18
+    D19
+    D20
 *************************************************************
 
 *************************************************************
@@ -74,56 +116,6 @@ Used DCodes :
     D21
     D22
     D23
-    D24
-    D25
-*************************************************************
-
-*************************************************************
-Generating : Bottom Solder
-      File : TaskAltium.GBS
-
-    Adding Layer      : Bottom Solder
-
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D12
-    D13
-    D14
-    D15
-    D16
-    D17
-    D18
-    D19
-    D20
-    D21
-    D22
-*************************************************************
-
-*************************************************************
-Generating : Top Overlay
-      File : TaskAltium.GTO
-
-    Adding Layer      : Top Overlay
-
-
-Used DCodes :
-    D10
-    D11
-*************************************************************
-
-*************************************************************
-Generating : Bottom Overlay
-      File : TaskAltium.GBO
-
-    Adding Layer      : Bottom Overlay
-
-
-Used DCodes :
-    D11
 *************************************************************
 
 *************************************************************
@@ -132,6 +124,6 @@ Generating : Profile
 
 
 Used DCodes :
-    D27
+    D25
 *************************************************************
 
