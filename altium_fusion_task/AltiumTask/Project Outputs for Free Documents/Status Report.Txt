@@ -1,9 +1,0 @@
-Output: Export STEP
-Type  : ExportSTEP
-From  : Variant [[No Variations]] of PCB Document [TaskAltium.PcbDoc]
-
-
-Files Generated   : 0
-Documents Printed : 0
-
-Finished Output Generation At 21:59:13 On 27.11.2026
